@@ -1,0 +1,48 @@
+{
+  "sources": [
+    {
+      "source": "S1",
+      "filename": "bài 1 2 3 hs.html",
+      "sha256": "afe0219777181a27c7ae928e8df8f76562ddcecac9b4addd1afab318b4bf0f9a",
+      "count": 210
+    },
+    {
+      "source": "S2",
+      "filename": "1----14 hs(1).html",
+      "sha256": "3adc33b56615685ed03d7d1f2c0a2960966fb7fd7b05ac2c3c851f3fb124c526",
+      "count": 770
+    }
+  ],
+  "total": 980,
+  "lessons": {
+    "Bài 1: Đại cương Hóa sinh & Chuyển hóa": 70,
+    "Bài 2: Xúc tác sinh học": 70,
+    "Bài 3: Chuyển hóa năng lượng": 70,
+    "Bài 4: Hóa học Glucid": 70,
+    "Bài 5: Hóa học Lipid": 70,
+    "Bài 6: Hóa học Protid": 70,
+    "Bài 7: Hóa học Acid nucleic": 70,
+    "Bài 8: Hóa học Hemoglobin": 70,
+    "Bài 9: Chuyển hóa Glucid": 70,
+    "Bài 10: Chuyển hóa Lipid": 70,
+    "Bài 11: Chuyển hóa Protid": 70,
+    "Bài 12: Chuyển hóa Acid nucleic": 70,
+    "Bài 13: Chuyển hóa Hemoglobin": 70,
+    "Bài 14: Liên quan điều hòa chuyển hóa": 70
+  },
+  "unique_system_ids": 980,
+  "unique_source_pairs": 980,
+  "cross_source_id_overlap": 210,
+  "valid_options": 980,
+  "valid_keys": 980,
+  "nonempty": {
+    "question": 980,
+    "explanation": 980,
+    "tip": 980,
+    "group": 587
+  },
+  "exact_duplicates": [],
+  "roundtrip_equal": true,
+  "academic_verified": false,
+  "bank_sha256": "0e21008ff90dc1e2ba64d4ddfd1227eb8d1460ae7ef964399b6b974fa73e554b"
+}

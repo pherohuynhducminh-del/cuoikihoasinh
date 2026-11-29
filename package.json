@@ -1,0 +1,6 @@
+{
+  "name": "cuoi-ki-hoa-sinh",
+  "private": true,
+  "scripts": { "build": "node scripts/build-bank.mjs", "test": "node --test tests/*.test.cjs" },
+  "devDependencies": { "playwright": "1.62.1" }
+}
